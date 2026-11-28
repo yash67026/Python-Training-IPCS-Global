@@ -1,4 +1,4 @@
-\# Python Training – IPCS Global
+Python Training – IPCS Global
 
 
 
