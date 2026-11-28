@@ -2,13 +2,9 @@ Python Training – IPCS Global
 
 
 
-This repository contains my Python programming practice codes, assignments, and exercises completed during my Python training at \*\*IPCS Global\*\*.
+This repository contains my Python programming practice codes, assignments, and exercises completed during my Python training at IPCS Global.
 
-
-
-\## Topics Covered
-
-
+Topics Covered:
 
 \- Python Fundamentals
 
