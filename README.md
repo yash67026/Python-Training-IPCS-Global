@@ -90,11 +90,6 @@ The purpose of this repository is to document my Python learning journey, streng
 
 \---
 
-
-
-\*\*Learning in Progress 🚀\*\*
-
-
-
-\*Maintained by Yashwanth H.\*
+Learning in Progress
+Maintained by Yashwanth H.
 
