@@ -74,7 +74,7 @@ The purpose of this repository is to document my Python learning journey, streng
 
 
 
-\Tools \& Technologies
+Tools \& Technologies
 
 
 
